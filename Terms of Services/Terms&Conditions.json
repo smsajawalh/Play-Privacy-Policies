@@ -1,0 +1,106 @@
+{
+  "documentType": "terms-general",
+  "scope": "all-apps",
+  "appName": "Android Applications",
+  "packageName": "general",
+  "developerName": "S. M. Sajawal Hussain",
+  "email": "support@example.com",
+  "contact": "+923001234567",
+  "effectiveDate": "2026-12-22",
+  "updateDate": "2026-12-29",
+  "version": "general",
+
+  "jurisdiction": "Pakistan",
+  "minAge": "13+",
+  "websiteUrl": "https://example.com",
+  "developerProfileUrl": "https://play.google.com/store/apps/developer?id=S.+M.+Sajawal+Hussain",
+  "supportHours": "Within 48 hours",
+  "backupDisclaimer": "You are responsible for backing up any local or device-stored data; uninstalling, clearing app data, or changing devices may permanently remove records.",
+
+  "sections": [
+    {
+      "id": "acceptance",
+      "heading": "1. Acceptance of Terms",
+      "body": "By downloading, installing, accessing, or using any application published by {{developerName}}, you agree to these Terms & Conditions. If you do not agree, do not use or install the applications."
+    },
+    {
+      "id": "scope",
+      "heading": "2. Scope and Applicability",
+      "body": "These general Terms apply to all current and future applications published by {{developerName}} unless an app provides separate or supplemental terms."
+    },
+    {
+      "id": "eligibility",
+      "heading": "3. Eligibility and Accounts",
+      "body": "You must meet the minimum age requirement ({{minAge}}) or have parent/guardian consent where required by law. Where accounts exist, you are responsible for keeping credentials confidential and reporting unauthorized access."
+    },
+    {
+      "id": "acceptable-use",
+      "heading": "4. Acceptable Use",
+      "body": "You may use the applications only for lawful purposes. You must not disrupt service security, attempt unauthorized access, reverse engineer protected components beyond statutory exceptions, or infringe third-party rights."
+    },
+    {
+      "id": "privacy",
+      "heading": "5. Privacy and Data Protection",
+      "body": "Data practices depend on each application's design and its dedicated Privacy Policy. Review the relevant app's Privacy Policy before sharing personal information or using connected features."
+    },
+    {
+      "id": "user-content",
+      "heading": "6. User Content and Local Storage",
+      "body": "You retain ownership of content you enter or generate, and you are responsible for its legality. {{backupDisclaimer}}"
+    },
+    {
+      "id": "payments",
+      "heading": "7. Purchases and Subscriptions",
+      "body": "If an application offers paid features, billing, refunds, and cancellations follow the checkout terms and the applicable store or payment provider's policies."
+    },
+    {
+      "id": "third-parties",
+      "heading": "8. Third-Party Services",
+      "body": "Applications may link to or integrate with third-party services operated independently. {{developerName}} is not responsible for their availability, terms, or content."
+    },
+    {
+      "id": "ip",
+      "heading": "9. Intellectual Property",
+      "body": "All software, branding, UI assets, and documentation remain the property of {{developerName}} or respective licensors. You receive a limited, revocable, non-exclusive license to use the apps."
+    },
+    {
+      "id": "updates-disclaimers",
+      "heading": "10. Updates, Disclaimers, and Liability",
+      "body": "Applications may change or be discontinued at any time and are provided \"as is\" and \"as available\" to the extent permitted by law. To the maximum extent permitted by law, {{developerName}} is not liable for indirect or consequential damages."
+    },
+    {
+      "id": "severability-law",
+      "heading": "11. Severability and Governing Law",
+      "body": "If any clause is found unenforceable, the remaining terms stay in effect. These Terms are governed by the laws of {{jurisdiction}}, subject to mandatory consumer protections."
+    },
+    {
+      "id": "contact",
+      "heading": "12. Contact",
+      "body": "For questions or notices regarding {{appName}}, contact {{developerName}} at {{email}} (typical response: {{supportHours}})."
+    }
+  ],
+
+  "footerButtons": [
+    {
+      "id": "developer-profile",
+      "label": "Developer Profile",
+      "type": "link",
+      "url": "https://play.google.com/store/apps/developer?id=S.+M.+Sajawal+Hussain",
+      "newTab": true
+    },
+    {
+      "id": "whatsapp",
+      "label": "WhatsApp Support",
+      "type": "whatsapp",
+      "phone": "923001234567",
+      "message": "Hello {{developerName}}, I have a general Terms & Conditions question about your apps."
+    },
+    {
+      "id": "email",
+      "label": "Email Support",
+      "type": "email",
+      "email": "support@example.com",
+      "subject": "General Terms Inquiry — {{developerName}}"
+    }
+  ]
+}

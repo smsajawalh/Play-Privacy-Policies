@@ -1,89 +1,318 @@
 {
   "documentType": "terms-general",
   "scope": "all-apps",
+  "documentTitle": "Terms of Service",
+  "documentLabel": "Legal Information",
+  "subtitlePrefix": "General Terms Governing the Use of",
   "appName": "Android Applications",
-  "packageName": "general",
   "developerName": "Syed Muhammad Sajawal Hussain",
   "email": "syedmuhammadsajawalhussain@gmail.com",
   "contact": "+923280841432",
   "effectiveDate": "2026-12-22",
   "updateDate": "2026-12-29",
-  "version": "general",
-
   "jurisdiction": "Pakistan",
   "minAge": "13+",
-  "websiteUrl": "https://example.com",
-  "developerProfileUrl": "www.linkedin.com/in/syedmuhammadsajawalhussain14326033",
   "supportHours": "Within 48 hours",
   "backupDisclaimer": "You are responsible for backing up any local or device-stored data; uninstalling, clearing app data, or changing devices may permanently remove records.",
-
+  "metaDescription": "Official Terms of Service governing the use of Android applications published by the developer.",
+  "introduction": [
+    "These Terms of Service establish the conditions governing the installation, access, and use of Android applications published by {{developerName}} through Google Play and other authorized Android distribution platforms.",
+    "Please read these Terms carefully before using any covered application. They define the responsibilities, rights, and obligations applicable to users and the developer."
+  ],
   "sections": [
     {
       "id": "acceptance",
       "heading": "1. Acceptance of Terms",
-      "body": "By downloading, installing, accessing, or using any application published by {{developerName}}, you agree to these Terms & Conditions. If you do not agree, do not use or install the applications."
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "By downloading, installing, accessing, or using an application covered by these Terms, you acknowledge that you have read, understood, and agreed to comply with these Terms of Service and any applicable additional conditions."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you do not agree with these Terms, you must discontinue using the relevant application and uninstall it from your device."
+        }
+      ]
     },
     {
       "id": "scope",
       "heading": "2. Scope and Applicability",
-      "body": "These general Terms apply to all current and future applications published by {{developerName}} unless an app provides separate or supplemental terms."
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "These Terms apply generally to all current and future Android applications published by {{developerName}}, unless separate application-specific terms are provided."
+        },
+        {
+          "type": "paragraph",
+          "text": "Individual applications may offer different functionalities, services, features, and requirements. Where additional conditions are necessary, they will apply alongside these general Terms."
+        }
+      ]
     },
     {
       "id": "eligibility",
-      "heading": "3. Eligibility and Accounts",
-      "body": "You must meet the minimum age requirement ({{minAge}}) or have parent/guardian consent where required by law. Where accounts exist, you are responsible for keeping credentials confidential and reporting unauthorized access."
+      "heading": "3. Eligibility and User Accounts",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Users must be legally permitted to access and use the relevant application under the laws applicable to them (minimum recommended age: {{minAge}}, or with parent or guardian consent where required). Certain applications may impose additional eligibility requirements."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where account registration is required, users must provide accurate and complete information and maintain the confidentiality of their login credentials."
+        },
+        {
+          "type": "paragraph",
+          "text": "Users are responsible for activities conducted through their accounts and should promptly report suspected unauthorized access through the available support channels."
+        }
+      ]
     },
     {
       "id": "acceptable-use",
       "heading": "4. Acceptable Use",
-      "body": "You may use the applications only for lawful purposes. You must not disrupt service security, attempt unauthorized access, reverse engineer protected components beyond statutory exceptions, or infringe third-party rights."
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Users agree to access and use the applications only for their intended purposes and in accordance with applicable laws, regulations, and these Terms."
+        },
+        {
+          "type": "paragraph",
+          "text": "Users must not:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Use an application for unlawful, fraudulent, or unauthorized purposes.",
+            "Interfere with the proper operation, security, or availability of an application.",
+            "Attempt to gain unauthorized access to application systems, accounts, or information.",
+            "Reverse engineer, modify, distribute, or reproduce application components except where permitted by applicable law or expressly authorized.",
+            "Use application features to violate the rights, privacy, or security of others.",
+            "Attempt to circumvent technical restrictions or security measures."
+          ]
+        }
+      ]
     },
     {
       "id": "privacy",
       "heading": "5. Privacy and Data Protection",
-      "body": "Data practices depend on each application's design and its dedicated Privacy Policy. Review the relevant app's Privacy Policy before sharing personal information or using connected features."
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The collection, storage, processing, and use of information depend on the functionality and technical design of each application."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each application may have its own Privacy Policy explaining the information it handles, the purposes of processing, applicable storage arrangements, and available user controls."
+        },
+        {
+          "type": "paragraph",
+          "text": "Users should review the relevant Privacy Policy before providing personal information or using features that involve data processing."
+        }
+      ]
     },
     {
       "id": "user-content",
-      "heading": "6. User Content and Local Storage",
-      "body": "You retain ownership of content you enter or generate, and you are responsible for its legality. {{backupDisclaimer}}"
+      "heading": "6. User Content and Information",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Certain applications may allow users to create, enter, upload, store, or manage information and other content."
+        },
+        {
+          "type": "paragraph",
+          "text": "Users remain responsible for the content and information they provide through these features. They must ensure that such content is lawful and does not infringe the rights of any third party."
+        },
+        {
+          "type": "paragraph",
+          "text": "Users retain ownership of their content, subject to any limited permissions necessary to operate the relevant application and provide its requested services."
+        },
+        {
+          "type": "paragraph",
+          "text": "{{backupDisclaimer}}"
+        }
+      ]
     },
     {
       "id": "payments",
-      "heading": "7. Purchases and Subscriptions",
-      "body": "If an application offers paid features, billing, refunds, and cancellations follow the checkout terms and the applicable store or payment provider's policies."
+      "heading": "7. Payments, Purchases, and Subscriptions",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Certain applications may offer paid features, digital purchases, subscriptions, or other paid services. Where applicable, relevant pricing and payment conditions will be presented before a transaction is completed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Payments may be processed through Google Play Billing or other authorized payment providers, depending on the application and the available payment arrangements."
+        },
+        {
+          "type": "paragraph",
+          "text": "Refunds, cancellations, and payment disputes may be subject to the applicable payment provider's policies and requirements of relevant law."
+        }
+      ]
     },
     {
       "id": "third-parties",
       "heading": "8. Third-Party Services",
-      "body": "Applications may link to or integrate with third-party services operated independently. {{developerName}} is not responsible for their availability, terms, or content."
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Applications may include links to or integrations with third-party websites, platforms, software, or services. Such services are independently operated and may be governed by separate terms and privacy policies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Users are responsible for reviewing the applicable terms of third-party services before using them. The developer does not control independently operated third-party services and is not responsible for their practices, availability, or content, subject to applicable law."
+        }
+      ]
     },
     {
       "id": "ip",
-      "heading": "9. Intellectual Property",
-      "body": "All software, branding, UI assets, and documentation remain the property of {{developerName}} or respective licensors. You receive a limited, revocable, non-exclusive license to use the apps."
+      "heading": "9. Intellectual Property Rights",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Unless otherwise stated, the software, design, branding, graphics, text, interface elements, and other materials provided as part of the applications are owned by or licensed to {{developerName}} and are protected by applicable intellectual property laws."
+        },
+        {
+          "type": "paragraph",
+          "text": "Users are granted a limited, non-exclusive, non-transferable, and revocable license to install and use the applications for their intended purposes, subject to these Terms."
+        },
+        {
+          "type": "paragraph",
+          "text": "No ownership rights are transferred to users through the installation or use of an application."
+        }
+      ]
     },
     {
-      "id": "updates-disclaimers",
-      "heading": "10. Updates, Disclaimers, and Liability",
-      "body": "Applications may change or be discontinued at any time and are provided \"as is\" and \"as available\" to the extent permitted by law. To the maximum extent permitted by law, {{developerName}} is not liable for indirect or consequential damages."
+      "id": "availability",
+      "heading": "10. Application Availability and Updates",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The developer may maintain, update, modify, improve, restrict, suspend, or discontinue an application or any of its features where reasonably necessary."
+        },
+        {
+          "type": "paragraph",
+          "text": "Updates may be introduced to improve functionality, security, compatibility, or performance. Certain features may require an updated application or a compatible Android device."
+        },
+        {
+          "type": "paragraph",
+          "text": "The developer does not guarantee uninterrupted availability of every application or feature."
+        }
+      ]
     },
     {
-      "id": "severability-law",
-      "heading": "11. Severability and Governing Law",
-      "body": "If any clause is found unenforceable, the remaining terms stay in effect. These Terms are governed by the laws of {{jurisdiction}}, subject to mandatory consumer protections."
+      "id": "warranties",
+      "heading": "11. Disclaimer of Warranties",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "To the extent permitted by applicable law, applications are provided on an \"as is\" and \"as available\" basis. Although reasonable efforts may be made to maintain their functionality, reliability, and security, the developer does not guarantee that every application will operate without interruption, errors, or defects."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nothing in these Terms excludes any warranty or consumer protection right that cannot lawfully be excluded under applicable law."
+        }
+      ]
+    },
+    {
+      "id": "liability",
+      "heading": "12. Limitation of Liability",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "To the maximum extent permitted by applicable law, the developer shall not be liable for indirect, incidental, special, or consequential damages arising from the use of, inability to use, or reliance upon an application."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nothing in these Terms excludes or limits liability for matters that cannot legally be excluded or limited under applicable law."
+        }
+      ]
+    },
+    {
+      "id": "termination",
+      "heading": "13. Suspension and Termination",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The developer may restrict or suspend access to an application where there is a reasonable basis to believe that these Terms have been violated, the application is being misused, or continued access presents a security or operational risk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Users may discontinue using an application at any time by uninstalling it from their devices."
+        },
+        {
+          "type": "paragraph",
+          "text": "Uninstalling an application does not necessarily delete information that may have been stored separately, including information held by third-party services."
+        }
+      ]
+    },
+    {
+      "id": "changes",
+      "heading": "14. Changes to These Terms",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "These Terms may be revised when necessary to reflect changes in applications, services, legal requirements, or operational practices."
+        },
+        {
+          "type": "paragraph",
+          "text": "Updated Terms will be published through the designated official website or another appropriate communication channel. The revised document will indicate its applicable effective or updated date."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where required by applicable law, users will be notified of material changes or asked to provide renewed consent."
+        }
+      ]
+    },
+    {
+      "id": "jurisdiction",
+      "heading": "15. Governing Law and Jurisdiction",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "These Terms shall be interpreted in accordance with the applicable laws of {{jurisdiction}}, subject to any mandatory legal requirements that apply in the user's jurisdiction."
+        },
+        {
+          "type": "paragraph",
+          "text": "Any dispute arising in connection with these Terms shall be submitted to the competent courts or authorities having jurisdiction under applicable law."
+        }
+      ]
+    },
+    {
+      "id": "severability",
+      "heading": "16. Severability",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "If any provision of these Terms is held to be invalid or unenforceable under applicable law, the remaining provisions shall continue in full force and effect."
+        }
+      ]
     },
     {
       "id": "contact",
-      "heading": "12. Contact",
-      "body": "For questions or notices regarding {{appName}}, contact {{developerName}} at {{email}} (typical response: {{supportHours}})."
+      "heading": "17. Contact and Support",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "For questions, concerns, or requests relating to these Terms of Service, users may contact {{developerName}} at {{email}} or through the official support buttons below. Typical response time: {{supportHours}}."
+        },
+        {
+          "type": "paragraph",
+          "text": "Contact number: {{contact}}"
+        }
+      ]
     }
   ],
-
+  "footer": {
+    "documentName": "Terms of Service",
+    "appLabel": "Applicable to",
+    "effectiveDateLabel": "Effective Date",
+    "updatedDateLabel": "Last Updated",
+    "rightsText": "All rights reserved."
+  },
   "footerButtons": [
     {
       "id": "developer-profile",
-      "label": "Linkedin Profile",
+      "label": "LinkedIn Profile",
       "type": "link",
       "url": "https://www.linkedin.com/in/syedmuhammadsajawalhussain14326033/",
       "newTab": true
@@ -93,7 +322,7 @@
       "label": "WhatsApp Support",
       "type": "whatsapp",
       "phone": "+923280841432",
-      "message": "Hello {{developerName}}, I have a general Terms & Conditions question about your apps."
+      "message": "Hello {{developerName}}, I have a general Terms of Service question about your apps."
     },
     {
       "id": "email",

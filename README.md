@@ -35,7 +35,7 @@ I have practical experience in developing Android applications, managing compute
 
 I am particularly interested in understanding technology beyond application development, including how operating systems, networks, and security mechanisms work together.
 
-**My professional focus:**
+**Professional Focus**
 
 - Software development and programming fundamentals
 - Native Android application development
@@ -46,77 +46,71 @@ I am particularly interested in understanding technology beyond application deve
 
 ---
 
-## 02 | TECHNICAL SKILLS
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+## 02 | TECHNICAL EXPERTISE
 
 ### 💻 Programming & Computer Science
 
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img src="https://img.shields.io/badge/OOP-2563EB?style=for-the-badge">
+  <img src="https://img.shields.io/badge/DSA-6A5ACD?style=for-the-badge">
+</p>
 
-<img src="https://img.shields.io/badge/OOP-2563EB?style=for-the-badge">
+- Object Oriented Programming
+- Data Structures and Algorithms
+- Programming fundamentals and problem solving
 
-<img src="https://img.shields.io/badge/DSA-6A5ACD?style=for-the-badge">
+### 📱 Android Application Development
 
-</td>
-<td width="50%" valign="top">
+<p>
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/XML-E34F26?style=for-the-badge&logo=xml&logoColor=white">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black">
+</p>
 
-### 📱 Android Development
-
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-
-<img src="https://img.shields.io/badge/XML-E34F26?style=for-the-badge&logo=xml&logoColor=white">
-
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
-
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black">
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- Native Android application development
+- Android SDK and XML based UI development
+- Local database management with SQLite
+- Firebase integration
+- PDF generation and document sharing
 
 ### 🌐 IT Infrastructure & Networking
 
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white">
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+</p>
 
-<img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white">
-
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
-
-- Network configuration and troubleshooting
+- Operating system installation and configuration
 - System administration and maintenance
-- Hardware diagnosis and technical support
+- Network configuration and troubleshooting
+- Computer hardware diagnosis and technical support
 
-</td>
-<td width="50%" valign="top">
+### 🔐 Cybersecurity & Network Security
 
-### 🔐 Cybersecurity
-
-<img src="https://img.shields.io/badge/Cybersecurity-1F6FEB?style=for-the-badge">
-
-<img src="https://img.shields.io/badge/Network_Security-168B72?style=for-the-badge">
+<p>
+  <img src="https://img.shields.io/badge/Cybersecurity-1F6FEB?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Network_Security-168B72?style=for-the-badge">
+</p>
 
 - Cybersecurity fundamentals
 - Network security concepts
 - System security awareness
+- Interest in secure system administration
 
 ### 🤖 Artificial Intelligence
 
-<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white">
-
-<img src="https://img.shields.io/badge/Google_AI-4285F4?style=for-the-badge&logo=google&logoColor=white">
+<p>
+  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white">
+  <img src="https://img.shields.io/badge/Google_AI-4285F4?style=for-the-badge&logo=google&logoColor=white">
+</p>
 
 - Generative AI fundamentals
 - AI fluency and frameworks
-
-</td>
-</tr>
-</table>
+- AI tools and practical applications
 
 ---
 
@@ -198,109 +192,92 @@ I am particularly interested in understanding technology beyond application deve
 
 ## 05 | PROFESSIONAL EXPERIENCE
 
-<table width="100%">
-<thead>
-<tr>
-<th align="left" width="28%">Organization</th>
-<th align="left" width="20%">Position</th>
-<th align="left" width="20%">Duration</th>
-<th align="left" width="32%">Responsibilities & Experience</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>SoftBit Corporations</strong></td>
-<td>Founder / CEO</td>
-<td>Jan 2024 – Present</td>
-<td>Leading business activities and exploring technology-based services and solutions.</td>
-</tr>
-<tr>
-<td><strong>Govt. Graduate College, Civil Lines, Sheikhupura</strong></td>
-<td>IT Lab Technician</td>
-<td>Oct 2025 – Nov 2025</td>
-<td>
-Managed 75 laptops across two computer laboratories. Performed Windows and software installations, system maintenance, troubleshooting, and network connectivity support.
-</td>
-</tr>
-<tr>
-<td><strong>Stars High School, Farooqabad</strong></td>
-<td>High School Teacher</td>
-<td>Jan 2025 – Jun 2025</td>
-<td>Taught Computer Science and Mathematics, focusing on conceptual understanding and practical problem-solving.</td>
-</tr>
-<tr>
-<td><strong>The Best Educational School, Kotsohnda</strong></td>
-<td>Elementary School Teacher</td>
-<td>May 2024 – Dec 2024</td>
-<td>Taught Computer Education and basic subjects, with an emphasis on conceptual learning and student development.</td>
-</tr>
-<tr>
-<td><strong>Tutor & Teaching Jobs Online</strong></td>
-<td>Computer Science Teacher</td>
-<td>Jan 2024 – Nov 2024</td>
-<td>Delivered online Computer Science lessons and explained technical concepts through practical examples.</td>
-</tr>
-<tr>
-<td><strong>Plug and Play Computers</strong></td>
-<td>Computer Hardware Technician</td>
-<td>Jul 2023 – Nov 2023</td>
-<td>Performed computer hardware diagnosis, troubleshooting, assembly, repair, and maintenance.</td>
-</tr>
-</tbody>
-</table>
+### Founder / CEO
+**SoftBit Corporations**
+
+<sub>January 2024 – Present</sub>
+
+Leading business activities and exploring technology-based services and solutions.
 
 ---
 
-## 06 | AREAS OF INTEREST
+### IT Lab Technician
+**Govt. Graduate College, Civil Lines, Sheikhupura**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Software_Engineering-2563EB?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Android_Development-3DDC84?style=for-the-badge&logo=android&logoColor=white">
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge">
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Cybersecurity-1F6FEB?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Network_Security-168B72?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Game_Development-8A2BE2?style=for-the-badge">
-  <img src="https://img.shields.io/badge/System_Administration-4B5563?style=for-the-badge">
+<sub>October 2025 – November 2025</sub>
+
+- Managed 75 laptops across two computer laboratories.
+- Performed Windows and software installations.
+- Handled system maintenance and technical troubleshooting.
+- Supported network connectivity and laboratory operations.
+
+---
+
+### High School Teacher
+**Stars High School, Farooqabad**
+
+<sub>January 2025 – June 2025</sub>
+
+- Taught Computer Science and Mathematics.
+- Explained technical and mathematical concepts through structured lessons.
+- Supported students in developing conceptual understanding and problem-solving skills.
+
+---
+
+### Elementary School Teacher
+**The Best Educational School, Kotsohnda**
+
+<sub>May 2024 – December 2024</sub>
+
+- Taught Computer Education and basic academic subjects.
+- Supported foundational learning and classroom activities.
+
+---
+
+### Computer Science Teacher
+**Tutor & Teaching Jobs Online**
+
+<sub>January 2024 – November 2024</sub>
+
+- Delivered online Computer Science lessons.
+- Explained programming and technical concepts through practical examples.
+
+---
+
+### Computer Hardware Technician
+**Plug and Play Computers**
+
+<sub>July 2023 – November 2023</sub>
+
+- Performed computer hardware diagnosis and troubleshooting.
+- Assisted with computer assembly, repair, and maintenance.
+- Identified and resolved common hardware-related issues.
+
+---
+
+## 06 | PROFESSIONAL INTERESTS
+
+<p>
+  <img src="https://img.shields.io/badge/Software_Engineering-2563EB?style=flat-square">
+  <img src="https://img.shields.io/badge/Android_Development-3DDC84?style=flat-square&logo=android&logoColor=white">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=flat-square">
+  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square">
+  <img src="https://img.shields.io/badge/Cybersecurity-1F6FEB?style=flat-square">
+  <img src="https://img.shields.io/badge/Network_Security-168B72?style=flat-square">
+  <img src="https://img.shields.io/badge/Game_Development-8A2BE2?style=flat-square">
+  <img src="https://img.shields.io/badge/System_Administration-4B5563?style=flat-square">
 </p>
 
 ---
 
 ## 07 | LANGUAGES
 
-<table width="100%">
-<thead>
-<tr>
-<th align="left" width="35%">Language</th>
-<th align="left" width="30%">Proficiency</th>
-<th align="left" width="35%">Communication</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Urdu</td>
-<td>Professional Working</td>
-<td>Professional communication</td>
-</tr>
-<tr>
-<td>English</td>
-<td>Limited Working</td>
-<td>Working knowledge</td>
-</tr>
-<tr>
-<td>Punjabi</td>
-<td>Limited Working</td>
-<td>Working knowledge</td>
-</tr>
-<tr>
-<td>Arabic</td>
-<td>Elementary</td>
-<td>Basic understanding</td>
-</tr>
-</tbody>
-</table>
+| Language | Proficiency |
+|:---|:---|
+| Urdu | Professional Working |
+| English | Limited Working |
+| Punjabi | Limited Working |
+| Arabic | Elementary |
 
 ---
 

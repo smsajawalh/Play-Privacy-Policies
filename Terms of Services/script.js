@@ -3,8 +3,9 @@ const LOCAL_JSON_URL = "./Terms&Conditions.json";
 
 // This is the published raw JSON fallback. Update it if you move the JSON file.
 const RAW_GITHUB_URL =
-  "https://raw.githubusercontent.com/smsajawalh/Play-Privacy-Policies/main/Terms%20of%20Services/Terms%26Conditions.json";
+  "https://raw.githubusercontent.com/smsajawalh/Play-Privacy-Policies/main/Terms%20of%20Service/Terms%26Conditions.json";
 
+// ===== TEMPLATE HELPERS =====
 function fillTemplate(value, data) {
   return String(value ?? "").replace(/\{\{(\w+)\}\}/g, (_, key) => {
     return data[key] === undefined || data[key] === null ? "" : String(data[key]);
@@ -13,7 +14,6 @@ function fillTemplate(value, data) {
 
 function formatDate(value) {
   if (!value) return "";
-  // Accept YYYY-MM-DD and other date strings.
   const date = new Date(`${value}T00:00:00`);
   if (Number.isNaN(date.getTime())) return String(value);
   return new Intl.DateTimeFormat("en-GB", {
@@ -23,6 +23,7 @@ function formatDate(value) {
   }).format(date);
 }
 
+// ===== VALIDATION =====
 function validateData(data) {
   if (!data || typeof data !== "object") {
     throw new Error("The JSON root must be an object.");
@@ -36,6 +37,7 @@ function validateData(data) {
   return data;
 }
 
+// ===== FETCH =====
 async function fetchJson(url) {
   const response = await fetch(url, { cache: "no-store" });
   if (!response.ok) throw new Error(`Could not load ${url}: HTTP ${response.status}`);
@@ -57,57 +59,89 @@ async function loadJsonData() {
   }
 }
 
+// ===== DOM HELPERS =====
 function setText(id, value) {
-  const element = document.getElementById(id);
-  if (element && value !== undefined && value !== null) {
-    element.textContent = String(value);
+  const el = document.getElementById(id);
+  if (el && value !== undefined && value !== null) {
+    el.textContent = String(value);
   }
 }
 
+function createElement(tag, className, textContent) {
+  const el = document.createElement(tag);
+  if (className) el.className = className;
+  if (textContent !== undefined) el.textContent = textContent;
+  return el;
+}
+
+// ===== RENDER INTRODUCTION =====
 function renderIntroduction(data) {
   const container = document.getElementById("introduction");
+  if (!container) return;
   container.replaceChildren();
 
   data.introduction.forEach((paragraphText) => {
-    const paragraph = document.createElement("p");
-    paragraph.textContent = fillTemplate(paragraphText, data);
-    container.appendChild(paragraph);
+    const p = createElement("p", null, fillTemplate(paragraphText, data));
+    container.appendChild(p);
   });
 }
 
+// ===== RENDER SECTIONS =====
 function renderLegalSections(data) {
   const container = document.getElementById("legal-sections");
+  if (!container) return;
   container.replaceChildren();
 
   data.sections.forEach((section) => {
-    const sectionElement = document.createElement("section");
-    sectionElement.className = "section";
-    if (section.id) sectionElement.id = `section-${section.id}`;
+    const sectionEl = createElement("section", "section");
+    if (section.id) sectionEl.id = `section-${section.id}`;
 
-    const heading = document.createElement("h2");
-    heading.textContent = fillTemplate(section.heading, data);
-    sectionElement.appendChild(heading);
+    const heading = createElement("h2", null, fillTemplate(section.heading, data));
+    sectionEl.appendChild(heading);
 
     (section.content || []).forEach((item) => {
       if (item.type === "list") {
-        const list = document.createElement("ul");
+        const ul = createElement("ul");
         (item.items || []).forEach((entry) => {
-          const listItem = document.createElement("li");
-          listItem.textContent = fillTemplate(entry, data);
-          list.appendChild(listItem);
+          const li = createElement("li", null, fillTemplate(entry, data));
+          ul.appendChild(li);
         });
-        sectionElement.appendChild(list);
+        sectionEl.appendChild(ul);
       } else {
-        const paragraph = document.createElement("p");
-        paragraph.textContent = fillTemplate(item.text, data);
-        sectionElement.appendChild(paragraph);
+        const p = createElement("p", null, fillTemplate(item.text, data));
+        sectionEl.appendChild(p);
       }
     });
 
-    container.appendChild(sectionElement);
+    container.appendChild(sectionEl);
   });
 }
 
+// ===== RENDER TABLE OF CONTENTS =====
+function renderToc(data) {
+  const tocList = document.getElementById("toc-list");
+  if (!tocList) return;
+  tocList.replaceChildren();
+
+  // Introduction link
+  const introLi = createElement("li");
+  const introLink = createElement("a", null, "Introduction");
+  introLink.href = "#introduction";
+  introLi.appendChild(introLink);
+  tocList.appendChild(introLi);
+
+  // Section links
+  (data.sections || []).forEach((section) => {
+    if (!section.heading) return;
+    const li = createElement("li");
+    const a = createElement("a", null, fillTemplate(section.heading, data));
+    a.href = `#section-${section.id || ""}`;
+    li.appendChild(a);
+    tocList.appendChild(li);
+  });
+}
+
+// ===== RENDER FOOTER BUTTONS =====
 function isSafeExternalUrl(value) {
   try {
     const url = new URL(value);
@@ -119,11 +153,12 @@ function isSafeExternalUrl(value) {
 
 function renderFooterButtons(data) {
   const container = document.getElementById("footer-links");
+  if (!container) return;
   container.replaceChildren();
 
   (data.footerButtons || []).forEach((buttonData) => {
-    const anchor = document.createElement("a");
-    anchor.className = `footer-btn${buttonData.id ? ` btn-${buttonData.id}` : ""}`;
+    const anchor = createElement("a", "footer-btn");
+    if (buttonData.id) anchor.classList.add(`btn-${buttonData.id}`);
     anchor.textContent = buttonData.label || "Open link";
 
     if (buttonData.type === "whatsapp") {
@@ -153,6 +188,7 @@ function renderFooterButtons(data) {
   });
 }
 
+// ===== MAIN RENDER =====
 function renderDocument(data) {
   const title = data.documentTitle || "Terms of Service";
   document.title = `${title} | ${data.appName || "Applications"}`;
@@ -171,6 +207,7 @@ function renderDocument(data) {
 
   renderIntroduction(data);
   renderLegalSections(data);
+  renderToc(data);
   renderFooterButtons(data);
 
   const footer = data.footer || {};
@@ -186,17 +223,18 @@ function renderDocument(data) {
   setText("current-year", new Date().getFullYear());
 }
 
+// ===== INITIALIZE =====
 async function initializeDocument() {
   try {
     const data = await loadJsonData();
     renderDocument(data);
   } catch (error) {
     console.error("Terms of Service could not be initialized:", error);
-    const message = document.createElement("p");
-    message.className = "load-error";
-    message.textContent =
-      "The Terms of Service could not be loaded. Please refresh the page or try again later.";
-    document.getElementById("terms-document").prepend(message);
+    const message = createElement("p", "load-error",
+      "The Terms of Service could not be loaded. Please refresh the page or try again later."
+    );
+    const doc = document.getElementById("terms-document");
+    if (doc) doc.prepend(message);
   }
 }
 

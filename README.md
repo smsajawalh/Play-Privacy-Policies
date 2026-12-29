@@ -1,175 +1,114 @@
+# Syed Muhammad Sajawal Hussain
 
-<!-- ===================================================== -->
-<!--                  DEVELOPER PROFILE                    -->
-<!-- ===================================================== -->
+### Software Developer | Android Developer
+**IT Systems & Network Specialist | Cybersecurity Enthusiast**
 
-<h1 align="center">Syed Muhammad Sajawal Hussain</h1>
-
-<h3 align="center">Software Developer | Android Developer</h3>
-
-<p align="center">
-  IT Systems & Network Specialist | Cybersecurity Enthusiast
-</p>
-
-<p align="center">
-  <a href="https://github.com/smsajawalh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/syedmuhammadsajawalhussain14326033/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:syedmuhammadsajawalhussain@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Software_Development-2563EB?style=flat-square">
-  <img src="https://img.shields.io/badge/Android_Development-3DDC84?style=flat-square&logo=android&logoColor=white">
-  <img src="https://img.shields.io/badge/Networking-168B72?style=flat-square">
-  <img src="https://img.shields.io/badge/Cybersecurity-6A5ACD?style=flat-square">
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=flat-square">
+<p align="left">
+  <a href="https://github.com/smsajawalh">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/sy edmuhammadsajawalhussain14326033">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:syedmuhammadsajawalhussain@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
 </p>
 
 ---
 
-## 01 | ABOUT ME
+## About Me
 
-I am a Software Developer and IT professional pursuing a Bachelor's degree in Information Technology. My background combines software development, native Android application development, IT infrastructure, computer networking, and cybersecurity.
+I am a Software Developer and BS Information Technology student with an interest in building practical software solutions and understanding the technologies behind modern computing systems.
 
-I have practical experience in Android development, computer hardware troubleshooting, system maintenance, IT laboratory management, and technical support. I am also expanding my knowledge of cybersecurity, artificial intelligence, and modern software technologies through professional learning and certifications.
+My technical interests include Android application development, programming, IT infrastructure, networking, cybersecurity, and artificial intelligence. I enjoy exploring new technologies, strengthening my technical knowledge, and applying what I learn to real-world challenges.
 
-I enjoy understanding how software, operating systems, networks, and security mechanisms work together to build reliable technology solutions.
+I believe in continuous learning, problem-solving, and developing reliable solutions through practical experience.
 
-**Professional Focus**
+## Technical Expertise
 
-- Software development and programming fundamentals
-- Native Android application development
-- IT infrastructure and system administration
-- Computer networking and network security
-- Cybersecurity and security operations
-- Artificial Intelligence and Generative AI
+### Programming & Computer Science
 
----
-
-## 02 | TECHNICAL EXPERTISE
-
-### 💻 Programming & Computer Science
-
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-  <img src="https://img.shields.io/badge/OOP-2563EB?style=for-the-badge">
-  <img src="https://img.shields.io/badge/DSA-6A5ACD?style=for-the-badge">
-</p>
-
-- Object Oriented Programming
+- C++
+- Object-Oriented Programming
 - Data Structures and Algorithms
-- Programming fundamentals and problem solving
+- Python
+- Programming Fundamentals
 
-### 📱 Android Application Development
+### Android Application Development
 
-<p>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/XML-E34F26?style=for-the-badge&logo=xml&logoColor=white">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black">
-</p>
+- Native Android Development
+- Java
+- Android SDK
+- XML Layout Design
+- SQLite Database
+- Firebase Fundamentals
+- PDF Generation and Sharing
 
-- Native Android application development
-- Android SDK and XML based UI development
-- Local database management with SQLite
-- Firebase integration
-- PDF generation and document sharing
+### IT Infrastructure & Networking
 
-### 🌐 IT Infrastructure & Networking
+- Windows and Linux Fundamentals
+- Operating System Installation and Configuration
+- System Administration
+- Network Administration
+- Cisco Packet Tracer
+- Hardware Troubleshooting
+- IT Technical Support
+- System Maintenance
 
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white">
-  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
-</p>
+### Cybersecurity & Network Security
 
-- Operating system installation and configuration
-- System administration and maintenance
-- Network configuration and troubleshooting
-- Computer hardware diagnosis and technical support
-- Linux command-line fundamentals
+- Cybersecurity Fundamentals
+- Network Security
+- Security Risks and Vulnerabilities
+- Threat Detection and Response
+- Linux and SQL Fundamentals
+- Python Automation Fundamentals
+- Security Best Practices
 
-### 🔐 Cybersecurity & Network Security
+### Artificial Intelligence
 
-<p>
-  <img src="https://img.shields.io/badge/Cybersecurity-1F6FEB?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Network_Security-168B72?style=for-the-badge">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/Python_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white">
-</p>
-
-- Foundations of cybersecurity and security risk management
-- Network security and threat awareness
-- Assets, threats, and vulnerabilities
-- Security detection and incident response fundamentals
-- Linux and SQL fundamentals for cybersecurity
-- Python automation for cybersecurity tasks
-- Responsible security practices
-
-### 🤖 Artificial Intelligence
-
-<p>
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white">
-  <img src="https://img.shields.io/badge/Google_AI-4285F4?style=for-the-badge&logo=google&logoColor=white">
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white">
-</p>
-
-- Generative AI and Large Language Models
-- AI fundamentals and practical applications
-- AI assisted research, writing, and data analysis
-- AI based application building
-- Responsible AI principles
+- Generative AI Fundamentals
+- Large Language Models
+- AI Applications
+- AI-Assisted Productivity
+- Responsible AI
+- AI-Based App Development
 
 ---
 
-## 03 | EDUCATION
+## Education
 
-<table width="100%">
-<thead>
-<tr>
-<th align="left" width="27%">Qualification</th>
-<th align="left" width="43%">Institution</th>
-<th align="left" width="18%">Duration</th>
-<th align="left" width="12%">Status</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>BS Information Technology</strong></td>
-<td>Govt. Graduate College for Boys, Civil Lines, Sheikhupura</td>
-<td>2023–2027</td>
-<td>Ongoing</td>
-</tr>
-<tr>
-<td><strong>Intermediate ICS</strong><br>Computer Science</td>
-<td>Govt. Graduate College for Boys, Civil Lines, Sheikhupura</td>
-<td>2021–2023</td>
-<td>Completed</td>
-</tr>
-<tr>
-<td><strong>Matriculation</strong><br>Computer Science</td>
-<td>Govt. Lasani Muslim Model High School, Farooqabad</td>
-<td>2019–2021</td>
-<td>Completed</td>
-</tr>
-</tbody>
-</table>
+| Qualification | Institution | Duration |
+|---|---|---|
+| BS Information Technology | Govt. Graduate College for Boys, Civil Lines, Sheikhupura | 2023 – 2027 |
+| Intermediate in Computer Science (ICS) | Govt. Graduate College for Boys, Civil Lines, Sheikhupura | 2021 – 2023 |
+| Matriculation in Computer Science | Govt. Lasani Muslim Model High School, Farooqabad | 2019 – 2021 |
 
 ---
 
-## 04 | CERTIFICATIONS & PROFESSIONAL LEARNING
+## Certifications & Professional Learning
 
-### 🛡️ Google Cybersecurity Professional Certificate
-
+### Google IT Support Professional Certificate
 **Google** · Offered by HED Colleges Lahore SKPRA
 
-<sub><strong>Professional Certificate</strong> · Completed</sub>
+<details>
+<summary><strong>View completed courses (6 of 6)</strong></summary>
 
-Completed all nine courses covering cybersecurity foundations, security operations, network protection, and automation.
+1. Technical Support Fundamentals
+2. The Bits and Bytes of Computer Networking
+3. Operating Systems and You: Becoming a Power User
+4. System Administration and IT Infrastructure Services
+5. IT Security: Defense against the Digital Dark Arts
+6. Accelerate Your Job Search with AI
+
+</details>
+
+### Google Cybersecurity Professional Certificate
+**Google** · Offered by HED Colleges Lahore SKPRA
 
 <details>
-<summary><strong>View completed courses (9)</strong></summary>
+<summary><strong>View completed courses (9 of 9)</strong></summary>
 
 1. Foundations of Cybersecurity
 2. Play It Safe: Manage Security Risks
@@ -183,16 +122,11 @@ Completed all nine courses covering cybersecurity foundations, security operatio
 
 </details>
 
-### 🤖 Google AI Professional Certificate
-
+### Google AI Professional Certificate
 **Google** · Offered by HED Colleges Lahore SKPRA
 
-<sub><strong>Professional Certificate</strong> · Completed</sub>
-
-Completed all seven courses focused on practical applications of artificial intelligence and AI assisted productivity.
-
 <details>
-<summary><strong>View completed courses (7)</strong></summary>
+<summary><strong>View completed courses (7 of 7)</strong></summary>
 
 1. AI Fundamentals
 2. AI for Brainstorming and Planning
@@ -204,16 +138,11 @@ Completed all seven courses focused on practical applications of artificial inte
 
 </details>
 
-### ☁️ Introduction to Generative AI Learning Path
-
+### Introduction to Generative AI Learning Path Specialization Certificate
 **Google Cloud**
 
-<sub><strong>Specialization Certificate</strong> · Completed</sub>
-
-Completed all four courses covering generative AI, large language models, and responsible AI.
-
 <details>
-<summary><strong>View completed courses (4)</strong></summary>
+<summary><strong>View completed courses (4 of 4)</strong></summary>
 
 1. Introduction to Generative AI
 2. Introduction to Large Language Models
@@ -222,106 +151,75 @@ Completed all four courses covering generative AI, large language models, and re
 
 </details>
 
-### 📱 AI for App Deployment
+### Additional Courses
 
-**Google** · Offered by HED Colleges Lahore SKPRA
-
-<sub><strong>Course</strong> · 100% Complete</sub>
-
-Completed additional learning focused on AI for application deployment.
-
-### 📚 Additional Learning
-
-- Introduction to Agent Skills
-- AI Fluency: Framework & Foundations
-- Introduction to Generative AI
+| Course | Provider | Status |
+|---|---|---|
+| Foundations of Project Management | Google · HED Colleges Lahore SKPRA | Completed |
+| AI Fundamentals | Google · HED Colleges Lahore SKPRA | Completed |
+| AI for Brainstorming and Planning | Google · HED Colleges Lahore SKPRA | Completed |
+| AI for App Deployment | Google · HED Colleges Lahore SKPRA | Completed |
+| Introduction to Agent Skills | Professional Learning | Completed |
+| AI Fluency: Framework & Foundations | Professional Learning | Completed |
+| Introduction to Generative AI | Professional Learning | Completed |
 
 ---
 
-## 05 | PROFESSIONAL EXPERIENCE
+## Professional Experience
 
-### Founder / CEO
-**SoftBit Corporations**
+### Founder & CEO
+**SoftBit Corporations** · January 2024 – Present
 
-<sub>January 2024 – Present</sub>
-
-Leading business activities and exploring technology-based services and solutions.
-
----
+- Working on software development and technology-based solutions.
+- Exploring digital products, software services, and business development.
 
 ### IT Lab Technician
-**Govt. Graduate College, Civil Lines, Sheikhupura**
+**Govt. Graduate College, Civil Lines, Sheikhupura** · October 2025 – November 2025
 
-<sub>October 2025 – November 2025</sub>
-
-- Managed 75 laptops across two computer laboratories.
-- Performed Windows and software installations.
-- Handled system maintenance and technical troubleshooting.
-- Supported network connectivity and laboratory operations.
-
----
+- Managed and maintained computer systems across two laboratories.
+- Performed Windows installation, software configuration, and system maintenance.
+- Troubleshot hardware, software, and network-related issues.
 
 ### High School Teacher
-**Stars High School, Farooqabad**
-
-<sub>January 2025 – June 2025</sub>
+**Stars High School, Farooqabad** · January 2025 – June 2025
 
 - Taught Computer Science and Mathematics.
-- Explained technical and mathematical concepts through structured lessons.
-- Supported students in developing conceptual understanding and problem-solving skills.
-
----
+- Supported students in understanding technical and academic concepts.
 
 ### Elementary School Teacher
-**The Best Educational School, Kotsohnda**
+**The Best Educational School, Kotsohnda** · May 2024 – December 2024
 
-<sub>May 2024 – December 2024</sub>
-
-- Taught Computer Education and basic academic subjects.
-- Supported foundational learning and classroom activities.
-
----
+- Delivered computer education and foundational academic subjects.
 
 ### Computer Science Teacher
-**Tutor & Teaching Jobs Online**
+**Tutor & Teaching Jobs Online** · January 2024 – November 2024
 
-<sub>January 2024 – November 2024</sub>
-
-- Delivered online Computer Science lessons.
-- Explained programming and technical concepts through practical examples.
-
----
+- Provided online computer science teaching and academic support.
 
 ### Computer Hardware Technician
-**Plug and Play Computers**
+**Plug and Play Computers** · July 2023 – November 2023
 
-<sub>July 2023 – November 2023</sub>
-
-- Performed computer hardware diagnosis and troubleshooting.
-- Assisted with computer assembly, repair, and maintenance.
-- Identified and resolved common hardware-related issues.
+- Diagnosed computer hardware and system-related issues.
+- Assisted with computer assembly, maintenance, and troubleshooting.
 
 ---
 
-## 06 | PROFESSIONAL INTERESTS
+## Professional Interests
 
-<p>
-  <img src="https://img.shields.io/badge/Software_Engineering-2563EB?style=flat-square">
-  <img src="https://img.shields.io/badge/Android_Development-3DDC84?style=flat-square&logo=android&logoColor=white">
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=flat-square">
-  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square">
-  <img src="https://img.shields.io/badge/Cybersecurity-1F6FEB?style=flat-square">
-  <img src="https://img.shields.io/badge/Network_Security-168B72?style=flat-square">
-  <img src="https://img.shields.io/badge/Game_Development-8A2BE2?style=flat-square">
-  <img src="https://img.shields.io/badge/System_Administration-4B5563?style=flat-square">
+<p align="left">
+  <img src="https://img.shields.io/badge/Software_Development-00599C?style=flat-square" alt="Software Development">
+  <img src="https://img.shields.io/badge/Android_Development-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android Development">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=flat-square" alt="Artificial Intelligence">
+  <img src="https://img.shields.io/badge/Cybersecurity-2C3E50?style=flat-square" alt="Cybersecurity">
+  <img src="https://img.shields.io/badge/Networking-0078D4?style=flat-square" alt="Networking">
+  <img src="https://img.shields.io/badge/IT_Infrastructure-555555?style=flat-square" alt="IT Infrastructure">
+  <img src="https://img.shields.io/badge/Problem_Solving-EA4B71?style=flat-square" alt="Problem Solving">
 </p>
 
----
-
-## 07 | LANGUAGES
+## Languages
 
 | Language | Proficiency |
-|:---|:---|
+|---|---|
 | Urdu | Professional Working |
 | English | Limited Working |
 | Punjabi | Limited Working |
@@ -329,18 +227,14 @@ Leading business activities and exploring technology-based services and solution
 
 ---
 
-## 08 | LET'S CONNECT
+## Connect With Me
 
-<p align="center">
-  <a href="https://github.com/smsajawalh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/syedmuhammadsajawalhussain14326033/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:syedmuhammadsajawalhussain@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<p align="left">
+  <a href="https://github.com/smsajawalh">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/sy edmuhammadsajawalhussain14326033">LinkedIn</a> ·
+  <a href="mailto:syedmuhammadsajawalhussain@gmail.com">Email</a>
 </p>
 
-<p align="center">📍 Sheikhupura, Punjab, Pakistan</p>
-
----
-
 <p align="center">
-  <strong>Building Knowledge. Developing Solutions. Exploring Technology.</strong>
+  <i>Learning continuously. Building practically. Growing through technology.</i>
 </p>

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -155,6 +154,44 @@
             text-decoration: underline;
         }
 
+        .footer-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin: 0 0 22px;
+        }
+
+        .footer-btn {
+            display: inline-block;
+            padding: 9px 16px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            border: 1px solid var(--border);
+            background: var(--background);
+            color: var(--primary-dark);
+            transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .footer-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+            text-decoration: none;
+        }
+
+        .footer-btn.btn-whatsapp {
+            background: #1a7f37;
+            border-color: #1a7f37;
+            color: #ffffff;
+        }
+
+        .footer-btn.btn-whatsapp:hover {
+            background: #14632b;
+            border-color: #14632b;
+        }
+
         .document-footer {
             margin-top: 48px;
             padding-top: 22px;
@@ -209,6 +246,10 @@
                 box-shadow: none;
             }
 
+            .footer-actions {
+                display: none;
+            }
+
             h2 {
                 break-after: avoid;
             }
@@ -233,24 +274,29 @@
         <h1>Terms of Service</h1>
 
         <p class="subtitle">
-            General Terms Governing the Use of Android Applications
+            General Terms Governing the Use of <span data-legal="appName">Android Applications</span>
         </p>
 
         <div class="document-details">
 
             <div class="detail">
                 <span class="detail-label">Applicability</span>
-                <span class="detail-value">Android Applications</span>
+                <span class="detail-value" data-legal="appName">Android Applications</span>
+            </div>
+
+            <div class="detail">
+                <span class="detail-label">Developer</span>
+                <span class="detail-value" data-legal="developerName">S. M. Sajawal Hussain</span>
             </div>
 
             <div class="detail">
                 <span class="detail-label">Effective Date</span>
-                <span class="detail-value">22 December 2026</span>
+                <span class="detail-value" data-legal="effectiveDate">22 December 2026</span>
             </div>
 
             <div class="detail">
                 <span class="detail-label">Last Updated</span>
-                <span class="detail-value">22 December 2026</span>
+                <span class="detail-value" data-legal="updateDate">22 December 2026</span>
             </div>
 
         </div>
@@ -262,7 +308,7 @@
         <p>
             These Terms of Service establish the conditions governing
             the installation, access, and use of Android applications
-            published by the developer through Google Play and other
+            published by <strong data-legal="developerName">the developer</strong> through Google Play and other
             authorized Android distribution platforms.
         </p>
 
@@ -298,7 +344,7 @@
 
         <p>
             These Terms apply generally to all current and future Android
-            applications published by the developer, unless separate
+            applications published by <span data-legal="developerName">the developer</span>, unless separate
             application-specific terms are provided.
         </p>
 
@@ -316,7 +362,7 @@
 
         <p>
             Users must be legally permitted to access and use the relevant
-            application under the laws applicable to them. Certain
+            application under the laws applicable to them (minimum recommended age: <strong data-legal="minAge">13+</strong>, or with parent/guardian consent where required). Certain
             applications may impose additional eligibility requirements.
         </p>
 
@@ -399,6 +445,10 @@
             limited permissions necessary to operate the relevant
             application and provide its requested services.
         </p>
+
+        <p data-legal="backupDisclaimer">
+            You are responsible for backing up any local or device-stored data; uninstalling, clearing app data, or changing devices may permanently remove records.
+        </p>
     </section>
 
 
@@ -453,7 +503,7 @@
             Unless otherwise stated, the software, design, branding,
             graphics, text, interface elements, and other materials
             provided as part of the applications are owned by or
-            licensed to the developer and are protected by applicable
+            licensed to <span data-legal="developerName">the developer</span> and are protected by applicable
             intellectual property laws.
         </p>
 
@@ -499,7 +549,7 @@
 
         <p>
             To the extent permitted by applicable law, applications
-            are provided on an "as available" basis. Although
+            are provided on an "as is" and "as available" basis. Although
             reasonable efforts may be made to maintain their
             functionality, reliability, and security, the developer
             does not guarantee that every application will operate
@@ -587,7 +637,7 @@
 
         <p>
             These Terms shall be interpreted in accordance with
-            the applicable laws of Pakistan, subject to any
+            the applicable laws of <strong data-legal="jurisdiction">Pakistan</strong>, subject to any
             mandatory legal requirements that apply in the
             user's jurisdiction.
         </p>
@@ -601,32 +651,129 @@
 
 
     <section class="section">
-        <h2>16. Contact and Support</h2>
+        <h2>16. Severability</h2>
+
+        <p>
+            If any provision of these Terms is held to be invalid or
+            unenforceable under applicable law, the remaining provisions
+            shall continue in full force and effect.
+        </p>
+    </section>
+
+
+    <section class="section">
+        <h2>17. Contact and Support</h2>
 
         <p>
             For questions, concerns, or requests relating to
-            these Terms of Service, users may contact the
-            developer through the official contact information
-            provided on the relevant application's Google Play
-            listing or official website.
+            these Terms of Service, users may contact <strong data-legal="developerName">the developer</strong>
+            at <a id="contact-email-link" href="mailto:support@example.com"><span data-legal="email">support@example.com</span></a>
+            or through the official support buttons below.
+            Typical response time: <span data-legal="supportHours">Within 48 hours</span>.
         </p>
     </section>
 
 
     <footer class="document-footer">
 
+        <div id="footer-links" class="footer-actions"></div>
+
         <p><strong>Terms of Service</strong></p>
 
-        <p>Applicable to Android Applications</p>
+        <p>Applicable to <span data-legal="appName">Android Applications</span></p>
 
-        <p>Effective Date: 22 December 2026</p>
+        <p>Effective Date: <span data-legal="effectiveDate">22 December 2026</span> | Last Updated: <span data-legal="updateDate">22 December 2026</span></p>
 
-        <p>&copy; 2026. All rights reserved.</p>
+        <p>&copy; <span id="current-year">2026</span> <span data-legal="developerName">S. M. Sajawal Hussain</span>. All rights reserved.</p>
 
     </footer>
 
 </main>
 </div>
+
+<script>
+  const LOCAL_JSON_URL = "./Terms&Conditions.json";
+  const RAW_GITHUB_URL =
+    "https://raw.githubusercontent.com/smsajawalh/Play-Privacy-Policies/main/Terms%20of%20Services/Terms%26Conditions.json";
+
+  function fillTemplate(text, data) {
+    return String(text ?? "").replace(/\{\{(\w+)\}\}/g, (_, key) => data[key] ?? "");
+  }
+
+  async function loadJsonData() {
+    try {
+      const res = await fetch(LOCAL_JSON_URL, { cache: "no-store" });
+      if (!res.ok) throw new Error(`Local fetch failed: ${res.status}`);
+      return await res.json();
+    } catch {
+      const fallbackRes = await fetch(RAW_GITHUB_URL, { cache: "no-store" });
+      if (!fallbackRes.ok) throw new Error(`Fallback fetch failed: ${fallbackRes.status}`);
+      return await fallbackRes.json();
+    }
+  }
+
+  function renderFooterButtons(data) {
+    const footer = document.getElementById("footer-links");
+    if (!footer || !Array.isArray(data.footerButtons)) return;
+
+    footer.innerHTML = "";
+
+    data.footerButtons.forEach((btn) => {
+      const a = document.createElement("a");
+      a.textContent = btn.label;
+      a.className = `footer-btn btn-${btn.id}`;
+
+      if (btn.type === "whatsapp") {
+        const msg = encodeURIComponent(fillTemplate(btn.message, data));
+        a.href = `https://wa.me/${btn.phone}?text=${msg}`;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+      } else if (btn.type === "email") {
+        const subject = encodeURIComponent(fillTemplate(btn.subject, data));
+        a.href = `mailto:${btn.email}?subject=${subject}`;
+      } else {
+        a.href = btn.url;
+        if (btn.newTab) {
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+        }
+      }
+
+      footer.appendChild(a);
+    });
+  }
+
+  (async function init() {
+    try {
+      const data = await loadJsonData();
+
+      if (data.appName) {
+        document.title = `Terms of Service | ${data.appName}`;
+      }
+
+      document.querySelectorAll("[data-legal]").forEach((el) => {
+        const key = el.getAttribute("data-legal");
+        if (data[key] !== undefined && data[key] !== "") {
+          el.textContent = data[key];
+        }
+      });
+
+      const emailLink = document.getElementById("contact-email-link");
+      if (emailLink && data.email) {
+        emailLink.href = `mailto:${data.email}`;
+      }
+
+      const yearEl = document.getElementById("current-year");
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      renderFooterButtons(data);
+    } catch (err) {
+      console.error("Failed to load Terms&Conditions.json:", err);
+    }
+  })();
+</script>
 
 </body>
 </html>

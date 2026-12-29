@@ -29,11 +29,11 @@
 
 ## 01 | ABOUT ME
 
-I am a Software Developer and IT professional pursuing a Bachelor's degree in Information Technology. My professional interests combine software engineering, native Android development, IT infrastructure, networking, and cybersecurity.
+I am a Software Developer and IT professional pursuing a Bachelor's degree in Information Technology. My background combines software development, native Android application development, IT infrastructure, computer networking, and cybersecurity.
 
-I have practical experience in developing Android applications, managing computer systems, troubleshooting hardware and software issues, and supporting network environments.
+I have practical experience in Android development, computer hardware troubleshooting, system maintenance, IT laboratory management, and technical support. I am also expanding my knowledge of cybersecurity, artificial intelligence, and modern software technologies through professional learning and certifications.
 
-I am particularly interested in understanding technology beyond application development, including how operating systems, networks, and security mechanisms work together.
+I enjoy understanding how software, operating systems, networks, and security mechanisms work together to build reliable technology solutions.
 
 **Professional Focus**
 
@@ -41,7 +41,7 @@ I am particularly interested in understanding technology beyond application deve
 - Native Android application development
 - IT infrastructure and system administration
 - Computer networking and network security
-- Cybersecurity fundamentals
+- Cybersecurity and security operations
 - Artificial Intelligence and Generative AI
 
 ---
@@ -88,29 +88,38 @@ I am particularly interested in understanding technology beyond application deve
 - System administration and maintenance
 - Network configuration and troubleshooting
 - Computer hardware diagnosis and technical support
+- Linux command-line fundamentals
 
 ### 🔐 Cybersecurity & Network Security
 
 <p>
   <img src="https://img.shields.io/badge/Cybersecurity-1F6FEB?style=for-the-badge">
   <img src="https://img.shields.io/badge/Network_Security-168B72?style=for-the-badge">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Python_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white">
 </p>
 
-- Cybersecurity fundamentals
-- Network security concepts
-- System security awareness
-- Interest in secure system administration
+- Foundations of cybersecurity and security risk management
+- Network security and threat awareness
+- Assets, threats, and vulnerabilities
+- Security detection and incident response fundamentals
+- Linux and SQL fundamentals for cybersecurity
+- Python automation for cybersecurity tasks
+- Responsible security practices
 
 ### 🤖 Artificial Intelligence
 
 <p>
   <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white">
   <img src="https://img.shields.io/badge/Google_AI-4285F4?style=for-the-badge&logo=google&logoColor=white">
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white">
 </p>
 
-- Generative AI fundamentals
-- AI fluency and frameworks
-- AI tools and practical applications
+- Generative AI and Large Language Models
+- AI fundamentals and practical applications
+- AI assisted research, writing, and data analysis
+- AI based application building
+- Responsible AI principles
 
 ---
 
@@ -149,44 +158,83 @@ I am particularly interested in understanding technology beyond application deve
 
 ---
 
-## 04 | CERTIFICATIONS & COURSES
+## 04 | CERTIFICATIONS & PROFESSIONAL LEARNING
 
-<table width="100%">
-<thead>
-<tr>
-<th align="left" width="30%">Course / Certification</th>
-<th align="left" width="25%">Category</th>
-<th align="left" width="45%">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Introduction to Agent Skills</strong></td>
-<td>Artificial Intelligence</td>
-<td>Introduction to agent skills and their role in AI-based workflows.</td>
-</tr>
-<tr>
-<td><strong>AI Fluency: Framework & Foundations</strong></td>
-<td>Artificial Intelligence</td>
-<td>Foundational understanding of AI fluency and frameworks for working with AI.</td>
-</tr>
-<tr>
-<td><strong>Introduction to Generative AI</strong></td>
-<td>Artificial Intelligence</td>
-<td>Fundamental concepts of generative AI and its practical applications.</td>
-</tr>
-<tr>
-<td><strong>Google AI Professional</strong></td>
-<td>Artificial Intelligence</td>
-<td>AI-related professional learning.</td>
-</tr>
-<tr>
-<td><strong>Google IT Support Specialist</strong></td>
-<td>Information Technology</td>
-<td>IT support, technical troubleshooting, and computer systems knowledge.</td>
-</tr>
-</tbody>
-</table>
+### 🛡️ Google Cybersecurity Professional Certificate
+
+**Google** · Offered by HED Colleges Lahore SKPRA
+
+<sub><strong>Professional Certificate</strong> · Completed</sub>
+
+Completed all nine courses covering cybersecurity foundations, security operations, network protection, and automation.
+
+<details>
+<summary><strong>View completed courses (9)</strong></summary>
+
+1. Foundations of Cybersecurity
+2. Play It Safe: Manage Security Risks
+3. Connect and Protect: Networks and Network Security
+4. Tools of the Trade: Linux and SQL
+5. Assets, Threats, and Vulnerabilities
+6. Sound the Alarm: Detection and Response
+7. Automate Cybersecurity Tasks with Python
+8. Put It to Work: Prepare for Cybersecurity Jobs
+9. Accelerate Your Job Search with AI
+
+</details>
+
+### 🤖 Google AI Professional Certificate
+
+**Google** · Offered by HED Colleges Lahore SKPRA
+
+<sub><strong>Professional Certificate</strong> · Completed</sub>
+
+Completed all seven courses focused on practical applications of artificial intelligence and AI assisted productivity.
+
+<details>
+<summary><strong>View completed courses (7)</strong></summary>
+
+1. AI Fundamentals
+2. AI for Brainstorming and Planning
+3. AI for Research and Insights
+4. AI for Writing and Communicating
+5. AI for Content Creation
+6. AI for Data Analysis
+7. AI for App Building
+
+</details>
+
+### ☁️ Introduction to Generative AI Learning Path
+
+**Google Cloud**
+
+<sub><strong>Specialization Certificate</strong> · Completed</sub>
+
+Completed all four courses covering generative AI, large language models, and responsible AI.
+
+<details>
+<summary><strong>View completed courses (4)</strong></summary>
+
+1. Introduction to Generative AI
+2. Introduction to Large Language Models
+3. Introduction to Responsible AI
+4. Responsible AI: Applying AI Principles with Google Cloud
+
+</details>
+
+### 📱 AI for App Deployment
+
+**Google** · Offered by HED Colleges Lahore SKPRA
+
+<sub><strong>Course</strong> · 100% Complete</sub>
+
+Completed additional learning focused on AI for application deployment.
+
+### 📚 Additional Learning
+
+- Introduction to Agent Skills
+- AI Fluency: Framework & Foundations
+- Introduction to Generative AI
 
 ---
 

@@ -6,10 +6,10 @@
   "policyTitle": "Privacy Policy",
   "pageTitle": "Privacy Policy | {{appName}}",
   "metaDescription": "{{appName}} Privacy Policy explains how personal and academic data is stored, protected, and managed locally on your device.",
-  "version": "V - 1.0.0",
+  "version": "V - 1.1.1",
   "edition": "Offline Edition",
   "effectiveDate": "2026-12-22",
-  "updateDate": "2026-12-22",
+  "updateDate": "2026-12-28",
   "introduction": [
     "At {{appName}}, we respect your privacy and are committed to protecting your personal and academic information. This Privacy Policy explains how information is stored, used, protected, and managed while using our application."
   ],

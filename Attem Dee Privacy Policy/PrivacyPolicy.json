@@ -1,0 +1,140 @@
+{
+  "documentType": "privacy-policy",
+  "scope": "single-application",
+  "appName": "Atten Dee",
+  "category": "Student Attendance Management System",
+  "policyTitle": "Privacy Policy",
+  "pageTitle": "Privacy Policy | {{appName}}",
+  "metaDescription": "{{appName}} Privacy Policy explains how personal and academic data is stored, protected, and managed locally on your device.",
+  "version": "V - 1.0.0",
+  "edition": "Offline Edition",
+  "effectiveDate": "2026-12-22",
+  "updateDate": "2026-12-22",
+  "introduction": [
+    "At {{appName}}, we respect your privacy and are committed to protecting your personal and academic information. This Privacy Policy explains how information is stored, used, protected, and managed while using our application."
+  ],
+  "policyInformation": [
+    { "label": "Application", "value": "{{appName}}" },
+    { "label": "Category", "value": "{{category}}" },
+    { "label": "Effective Date", "value": "{{effectiveDate}}", "format": "date" },
+    { "label": "Version", "value": "{{version}}" },
+    { "label": "Edition", "value": "{{edition}}" }
+  ],
+  "sections": [
+    {
+      "title": "Offline Operation and Local Data Storage",
+      "content": [
+        { "type": "paragraph", "text": "{{appName}} is designed to operate completely offline. All application data is stored locally on the user's device. The application does not require an internet connection to perform its core attendance management functions." },
+        { "type": "list", "items": [
+          { "label": "No Cloud Transmission:", "text": "User profiles, student rosters, attendance records, subject details, and attendance statistics remain stored locally on the device." },
+          { "label": "No External Data Collection:", "text": "The application does not transmit or upload personal or academic information to external servers, cloud databases, or analytics providers." },
+          { "label": "No Remote Monitoring:", "text": "The application does not remotely monitor user activities or access locally stored records." }
+        ] }
+      ]
+    },
+    {
+      "title": "Profile Information and Its Usage",
+      "content": [
+        { "type": "paragraph", "text": "During profile setup, users may provide instructor information required for generating official attendance reports." },
+        { "type": "paragraph", "text": "The information may include:" },
+        { "type": "list", "items": [
+          { "text": "Full Name" },
+          { "text": "Designation" },
+          { "text": "Contact Number" },
+          { "text": "Email Address" },
+          { "text": "Identifier Type and Identifier Value" }
+        ] },
+        { "type": "paragraph", "text": "This information is used exclusively to display instructor details in the headers and footers of generated PDF attendance reports." },
+        { "type": "paragraph", "text": "Profile information is stored in local application preferences on the device and is not shared with third parties or transmitted to the application developer." }
+      ]
+    },
+    {
+      "title": "Application Permissions",
+      "content": [
+        { "type": "paragraph", "text": "{{appName}} requests only the permissions required to support its offline features. Each permission serves a specific purpose." },
+        { "type": "table",
+          "headers": ["Permission", "Supported Android Versions", "Purpose"],
+          "rows": [
+            ["WRITE_EXTERNAL_STORAGE", "Android 7.0 – 9.0", "Saves generated PDF attendance reports and roster backup files to device storage."],
+            ["READ_EXTERNAL_STORAGE", "Android 7.0 – 12", "Allows users to import student roster backup files in JSON format."],
+            ["POST_NOTIFICATIONS", "Android 13 and above", "Displays local notifications when PDF reports or roster backups are generated."],
+            ["FileProvider (content://)", "All Supported Android Versions", "Provides secure file sharing for PDF reports and JSON backups through applications selected by the user."]
+          ]
+        },
+        { "type": "paragraph", "text": "File sharing through applications such as WhatsApp, Telegram, and Gmail occurs only when initiated by the user. Once a file is shared, its handling is subject to the receiving application's privacy policy." }
+      ]
+    },
+    {
+      "title": "Attendance Records and Data Integrity",
+      "content": [
+        { "type": "paragraph", "text": "{{appName}} maintains attendance records locally to support accurate academic record management and reporting." },
+        { "type": "paragraph", "text": "Once an attendance session is committed, its records are treated as permanent and cannot be modified or re-marked through the application's normal attendance workflow." },
+        { "type": "paragraph", "text": "This approach helps prevent accidental changes and supports the integrity of academic attendance records." }
+      ]
+    },
+    {
+      "title": "Report Generation and File Sharing",
+      "content": [
+        { "type": "paragraph", "text": "{{appName}} provides users with options to generate attendance reports and student roster backups. These operations remain under the user's control." },
+        { "type": "list", "items": [
+          { "label": "PDF Reports:", "text": "Attendance reports are generated locally when the user selects the appropriate export option." },
+          { "label": "JSON Backups:", "text": "Student roster backup files are created locally when requested by the user." },
+          { "label": "User-Controlled Sharing:", "text": "Files are shared only when the user explicitly selects the Share option." },
+          { "label": "File Ownership:", "text": "Users control where and with whom their exported files are shared." }
+        ] }
+      ]
+    },
+    {
+      "title": "Data Deletion and Application Reset",
+      "content": [
+        { "type": "paragraph", "text": "Users can manage and delete locally stored application data through the Settings & Tools section. The application provides the following options:" },
+        { "type": "list", "items": [
+          { "label": "Clear Attendance Data:", "text": "Deletes previously saved attendance sessions and records while keeping enrolled student lists." },
+          { "label": "Clear Saved PDFs:", "text": "Deletes generated PDF report files stored in the application's local cache." },
+          { "label": "Clear Login Information:", "text": "Removes saved instructor profile credentials." },
+          { "label": "Clear All Data (App Reset):", "text": "Removes profile information, student lists, attendance records, and cached PDFs, restoring the application to its initial state." }
+        ] },
+        { "type": "paragraph", "text": "Data deletion through the application is intended to remove the selected information from the application's local storage. Separately exported or shared copies may remain in other device locations or receiving applications." }
+      ]
+    },
+    {
+      "title": "Third-Party Services",
+      "content": [
+        { "type": "paragraph", "text": "{{appName}} does not integrate with cloud storage, external analytics platforms, or third-party advertising services for collecting user data." },
+        { "type": "paragraph", "text": "However, users may choose to share exported files through third-party applications. Any information shared through those applications is governed by their respective privacy policies and practices." }
+      ]
+    },
+    {
+      "title": "Children's and Student Information",
+      "content": [
+        { "type": "paragraph", "text": "{{appName}} may be used to manage student attendance information, including information relating to students under the age of 18." },
+        { "type": "paragraph", "text": "Student information is stored locally on the instructor's device and is not transmitted to external servers by {{appName}}. Users are responsible for ensuring that student information is handled appropriately and that any applicable institutional privacy requirements are followed." }
+      ]
+    },
+    {
+      "title": "Security and User Responsibility",
+      "content": [
+        { "type": "paragraph", "text": "{{appName}} is designed to keep application data on the user's device rather than relying on remote storage." },
+        { "type": "paragraph", "text": "Since information is stored locally, users are responsible for maintaining the security of their devices, using appropriate device locks, and protecting exported backup files and attendance reports from unauthorized access." },
+        { "type": "paragraph", "text": "Uninstalling the application or clearing its application storage may result in the loss of locally stored information. Users should export necessary backups before performing these actions." }
+      ]
+    },
+    {
+      "title": "Privacy Policy Updates",
+      "content": [
+        { "type": "paragraph", "text": "This Privacy Policy may be updated when application functionality, data handling practices, or applicable requirements change." },
+        { "type": "paragraph", "text": "Any revised version will include an updated effective date and version number. Users are encouraged to review this page periodically." }
+      ]
+    },
+    {
+      "title": "Contact and Privacy Questions",
+      "content": [
+        { "type": "paragraph", "text": "If you have questions, concerns, or requests regarding this Privacy Policy or the management of locally stored application data, please refer to the official application distribution details or contact your organization's IT administrator." }
+      ]
+    }
+  ],
+  "footer": {
+    "policyName": "Privacy Policy",
+    "rightsText": "All rights reserved."
+  }
+}
